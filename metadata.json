@@ -1,0 +1,6 @@
+{
+  "name": "GridDesk",
+  "description": "Real-time IT operations dashboard powered by Google Sheets for tracking departmental computer systems, complaints, daily routine tasks, network health, and team roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
